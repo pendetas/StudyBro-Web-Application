@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet
+packages/
+*.nupkg
+!packages/build/
+
+# ASP.NET generated files
+App_Data/*.mdf
+App_Data/*.ldf
+App_Data/*.log
+
+# Runtime uploads and local media
+Lecture Student (Update)/uploads/
+
+# Secrets and local config
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.pubxml
+*.publishsettings
+
+# Windows / editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
